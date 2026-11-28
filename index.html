@@ -1,0 +1,113 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CipherSafe - Data Security</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">🔐 CipherSafe</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#encrypt">Encrypt</a></li>
+            <li><a href="#decrypt">Decrypt</a></li>
+            <li><a href="#tips">Security Tips</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>Protect Your Digital World</h1>
+        <p>Simple encryption. Safer data. Better privacy.</p>
+        <a href="#encrypt" class="btn">Get Started</a>
+    </section>
+
+    <!-- Encrypt Section -->
+    <section id="encrypt" class="section">
+        <h2>Encrypt Your Message</h2>
+        <p>Convert your message into protected encrypted data.</p>
+
+        <textarea id="plainText" placeholder="Enter your message here..."></textarea>
+
+        <input type="password" id="encryptPassword"
+            placeholder="Enter encryption password">
+
+        <button onclick="encryptMessage()">Encrypt Message</button>
+
+        <textarea id="encryptedText"
+            placeholder="Your encrypted message will appear here..."
+            readonly></textarea>
+
+            <button onclick="copyEncryptedText()">
+    Copy Encrypted Text
+</button>
+    </section>
+    
+
+    <!-- Decrypt Section -->
+    <section id="decrypt" class="section">
+        <h2>Decrypt Your Message</h2>
+        <p>Recover your original message using the correct password.</p>
+
+        <textarea id="cipherText"
+            placeholder="Paste encrypted message here..."></textarea>
+
+        <input type="password" id="decryptPassword"
+            placeholder="Enter decryption password">
+
+        <button onclick="decryptMessage()">Decrypt Message</button>
+
+        <textarea id="decryptedText"
+            placeholder="Your decrypted message will appear here..."
+            readonly></textarea>
+    </section>
+
+    <!-- Security Tips Section -->
+    <section id="tips" class="section">
+        <h2>Data Security Tips</h2>
+
+        <div class="tips-container">
+            <div class="tip-card">
+                <h3>🔑 Strong Password</h3>
+                <p>Use a strong password with letters, numbers and symbols.</p>
+            </div>
+
+            <div class="tip-card">
+                <h3>🔒 Protect Your Data</h3>
+                <p>Never share sensitive personal information with strangers.</p>
+            </div>
+
+            <div class="tip-card">
+                <h3>⚠️ Avoid Phishing</h3>
+                <p>Do not click suspicious links or unknown attachments.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <h2>About CipherSafe</h2>
+        <p>
+            CipherSafe is a simple data security website designed to help
+            users understand encryption, decryption and the importance
+            of protecting digital information.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 CipherSafe | Cryptography & Data Security</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
